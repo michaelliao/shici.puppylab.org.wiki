@@ -16,9 +16,10 @@
 
 # 部署
 
-推荐部署环境：
+部署环境：
 
 - Ubuntu 16.04
+- Python 2.7
 
 部署脚本：`ansible/deploy.sh`
 
